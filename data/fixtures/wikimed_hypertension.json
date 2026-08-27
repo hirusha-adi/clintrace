@@ -1,0 +1,39 @@
+{
+  "_test_data": true,
+  "_warning": "SYNTHETIC TEST DATA ONLY — NOT FOR CLINICAL USE",
+  "source_id": "wikimed",
+  "document": {
+    "id": "wikimed:hypertension",
+    "external_id": "hypertension",
+    "title": "Hypertension (TEST DATA — encyclopedia background)",
+    "document_type": "encyclopedia",
+    "jurisdiction": "international",
+    "evidence_type": "background_reference",
+    "updated_date": "2026-07-14",
+    "version": "wikimed_en_test_2026-07",
+    "source_url": "https://mdwiki.org/wiki/Hypertension",
+    "licence": "CC BY-SA",
+    "status": "active",
+    "retracted": false,
+    "metadata_json": {
+      "test_data": true,
+      "background_only": true
+    }
+  },
+  "chunks": [
+    {
+      "id": "wikimed:hypertension:overview:0000",
+      "chunk_index": 0,
+      "heading": "Overview",
+      "section_path": ["Hypertension (TEST DATA — encyclopedia background)", "Overview"],
+      "text": "Hypertension, also known as high blood pressure, is a long-term condition in which the blood pressure in the arteries is persistently elevated. It is a major risk factor for stroke, heart failure, and chronic kidney disease."
+    },
+    {
+      "id": "wikimed:hypertension:treatment:0001",
+      "chunk_index": 1,
+      "heading": "Treatment",
+      "section_path": ["Hypertension (TEST DATA — encyclopedia background)", "Treatment", "First-line medications"],
+      "text": "Background information (not clinical guidance): Lifestyle changes such as reduced sodium intake, weight management, and regular exercise are commonly recommended. Several classes of medications—including ACE inhibitors, ARBs, calcium channel blockers, and diuretics—are used in clinical practice depending on local protocols."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_test_data": true,
+  "_warning": "SYNTHETIC TEST DATA ONLY — NOT FOR CLINICAL USE",
+  "source_id": "tga_au",
+  "document": {
+    "id": "tga_au:perindopril-5mg-pi",
+    "external_id": "perindopril-5mg-pi",
+    "title": "Perindopril 5 mg Tablets — Product Information (TEST DATA)",
+    "document_type": "medicine_pi",
+    "jurisdiction": "AU",
+    "evidence_type": "medicine_information",
+    "publication_date": "2024-11-01",
+    "updated_date": "2025-08-01",
+    "version": "PI v12",
+    "source_url": "https://example.tga.gov.au/medicines/perindopril-5mg",
+    "licence": "Crown copyright (synthetic test label)",
+    "status": "active",
+    "retracted": false,
+    "metadata_json": {
+      "medicine_name": "perindopril",
+      "strength": "5 mg",
+      "form": "tablet",
+      "test_data": true
+    }
+  },
+  "chunks": [
+    {
+      "id": "tga_au:perindopril-5mg-pi:indications:0000",
+      "chunk_index": 0,
+      "heading": "Indications",
+      "section_path": ["Perindopril 5 mg Tablets — Product Information (TEST DATA)", "Indications"],
+      "text": "TEST DATA: Perindopril is indicated for the treatment of hypertension and heart failure (as an adjunct) in adults. This is synthetic product information for demonstration only."
+    },
+    {
+      "id": "tga_au:perindopril-5mg-pi:dosage:0001",
+      "chunk_index": 1,
+      "heading": "Dosage and administration",
+      "section_path": ["Perindopril 5 mg Tablets — Product Information (TEST DATA)", "Dosage and administration"],
+      "text": "TEST DATA — Dosage and administration: Hypertension: initial dose 5 mg once daily, taken in the morning. If blood pressure is not adequately controlled after 4 weeks, increase to 10 mg once daily. Maximum recommended dose 10 mg daily in most patients. Reduce initial dose to 2.5 mg in elderly patients or those with renal impairment. Monitor renal function and serum potassium."
+    },
+    {
+      "id": "tga_au:perindopril-5mg-pi:contraindications:0002",
+      "chunk_index": 2,
+      "heading": "Contraindications",
+      "section_path": ["Perindopril 5 mg Tablets — Product Information (TEST DATA)", "Contraindications"],
+      "text": "Contraindicated in pregnancy, history of angioedema associated with ACE inhibitors, and bilateral renal artery stenosis."
+    }
+  ]
+}

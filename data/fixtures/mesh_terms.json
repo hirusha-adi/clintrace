@@ -1,0 +1,29 @@
+{
+  "_test_data": true,
+  "_warning": "SYNTHETIC TEST DATA ONLY — MeSH terminology sample",
+  "source_id": "mesh",
+  "document": {
+    "id": "mesh:D006973",
+    "external_id": "D006973",
+    "title": "Hypertension",
+    "document_type": "terminology",
+    "jurisdiction": "international",
+    "evidence_type": "terminology",
+    "licence": "Public domain",
+    "status": "active",
+    "metadata_json": {
+      "mesh_id": "D006973",
+      "synonyms": ["High Blood Pressure", "Elevated Blood Pressure"],
+      "test_data": true
+    }
+  },
+  "chunks": [
+    {
+      "id": "mesh:D006973:descriptor:0000",
+      "chunk_index": 0,
+      "heading": "Hypertension",
+      "section_path": ["MeSH", "Hypertension"],
+      "text": "Hypertension\nSynonyms: High Blood Pressure, Elevated Blood Pressure"
+    }
+  ]
+}

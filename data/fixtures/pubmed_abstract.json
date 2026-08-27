@@ -1,0 +1,33 @@
+{
+  "_test_data": true,
+  "_warning": "SYNTHETIC TEST DATA ONLY — NOT FOR CLINICAL USE",
+  "source_id": "pubmed",
+  "document": {
+    "id": "pubmed:38123456",
+    "external_id": "38123456",
+    "title": "First-line antihypertensive therapy: a systematic review and network meta-analysis (TEST DATA)",
+    "document_type": "systematic_review",
+    "jurisdiction": "international",
+    "evidence_type": "systematic_review",
+    "publication_date": "2024-02-15",
+    "pmid": "38123456",
+    "doi": "10.1000/example.systematic.review",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38123456/",
+    "licence": "PubMed metadata terms",
+    "status": "active",
+    "retracted": false,
+    "metadata_json": {
+      "publication_types": ["Systematic Review", "Meta-Analysis"],
+      "test_data": true
+    }
+  },
+  "chunks": [
+    {
+      "id": "pubmed:38123456:abstract:0000",
+      "chunk_index": 0,
+      "heading": "Abstract",
+      "section_path": ["First-line antihypertensive therapy: a systematic review and network meta-analysis (TEST DATA)", "Abstract"],
+      "text": "Background: Choice of first-line antihypertensive therapy remains debated. Methods: We searched major databases through December 2023 for randomised trials comparing first-line antihypertensive classes. Results: ACE inhibitors and ARBs demonstrated comparable blood pressure reduction and cardiovascular outcomes versus thiazide diuretics and calcium channel blockers in the general population. Conclusions: Several first-line classes appear broadly equivalent; selection should consider comorbidity, tolerability, and local guidelines."
+    }
+  ]
+}

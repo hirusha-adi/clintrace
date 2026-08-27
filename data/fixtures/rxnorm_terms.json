@@ -1,0 +1,29 @@
+{
+  "_test_data": true,
+  "_warning": "SYNTHETIC TEST DATA ONLY — RxNorm terminology sample",
+  "source_id": "rxnorm",
+  "document": {
+    "id": "rxnorm:29046",
+    "external_id": "29046",
+    "title": "lisinopril",
+    "document_type": "terminology",
+    "jurisdiction": "US",
+    "evidence_type": "terminology",
+    "licence": "UMLS terms (synthetic sample)",
+    "status": "active",
+    "metadata_json": {
+      "rxcui": "29046",
+      "synonyms": ["Prinivil", "Zestril"],
+      "test_data": true
+    }
+  },
+  "chunks": [
+    {
+      "id": "rxnorm:29046:term:0000",
+      "chunk_index": 0,
+      "heading": "lisinopril",
+      "section_path": ["RxNorm", "lisinopril"],
+      "text": "lisinopril\nSynonyms: Prinivil, Zestril"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "_test_data": true,
+  "_warning": "SYNTHETIC TEST DATA ONLY — NOT FOR CLINICAL USE",
+  "source_id": "dailymed_us",
+  "document": {
+    "id": "dailymed_us:lisinopril-10mg-spl",
+    "external_id": "lisinopril-10mg-spl",
+    "title": "Lisinopril 10 mg Tablets — DailyMed-style SPL (TEST DATA)",
+    "document_type": "medicine_label",
+    "jurisdiction": "US",
+    "evidence_type": "medicine_information",
+    "publication_date": "2023-05-10",
+    "updated_date": "2025-01-20",
+    "version": "SPL v3",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/example/lisinopril",
+    "licence": "Public domain / NLM terms (synthetic)",
+    "status": "active",
+    "retracted": false,
+    "metadata_json": {
+      "medicine_name": "lisinopril",
+      "strength": "10 mg",
+      "test_data": true,
+      "medicine_lane": "US"
+    }
+  },
+  "chunks": [
+    {
+      "id": "dailymed_us:lisinopril-10mg-spl:indications:0000",
+      "chunk_index": 0,
+      "heading": "INDICATIONS AND USAGE",
+      "section_path": ["Lisinopril 10 mg Tablets — DailyMed-style SPL (TEST DATA)", "INDICATIONS AND USAGE"],
+      "text": "TEST DATA: Lisinopril is indicated for the treatment of hypertension in adults and paediatric patients 6 years of age and older."
+    },
+    {
+      "id": "dailymed_us:lisinopril-10mg-spl:dosage:0001",
+      "chunk_index": 1,
+      "heading": "DOSAGE AND ADMINISTRATION",
+      "section_path": ["Lisinopril 10 mg Tablets — DailyMed-style SPL (TEST DATA)", "DOSAGE AND ADMINISTRATION"],
+      "text": "TEST DATA — Initial dose for hypertension in adults: 10 mg once daily. Usual maintenance range 20–40 mg once daily. Maximum 80 mg daily. Use lower initial doses in volume-depleted patients."
+    }
+  ]
+}

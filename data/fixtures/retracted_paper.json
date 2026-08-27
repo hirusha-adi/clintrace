@@ -1,0 +1,34 @@
+{
+  "_test_data": true,
+  "_warning": "SYNTHETIC TEST DATA ONLY — NOT FOR CLINICAL USE",
+  "source_id": "pubmed",
+  "document": {
+    "id": "pubmed:39111111",
+    "external_id": "39111111",
+    "title": "Vitamin X for hypertension: a retracted randomised trial (TEST DATA)",
+    "document_type": "rct",
+    "jurisdiction": "international",
+    "evidence_type": "rct",
+    "publication_date": "2022-04-01",
+    "pmid": "39111111",
+    "doi": "10.1000/example.retracted",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39111111/",
+    "licence": "PubMed metadata terms",
+    "status": "active",
+    "retracted": true,
+    "metadata_json": {
+      "publication_types": ["Retracted Publication", "Randomized Controlled Trial"],
+      "retraction_notice": "Retracted due to fabricated data (synthetic test record)",
+      "test_data": true
+    }
+  },
+  "chunks": [
+    {
+      "id": "pubmed:39111111:abstract:0000",
+      "chunk_index": 0,
+      "heading": "Abstract",
+      "section_path": ["Vitamin X for hypertension: a retracted randomised trial (TEST DATA)", "Abstract"],
+      "text": "RETRACTED TEST ARTICLE: This synthetic abstract claimed dramatic blood pressure reductions with Vitamin X. The publication has been retracted and must never be used as evidence."
+    }
+  ]
+}

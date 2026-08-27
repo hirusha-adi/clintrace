@@ -1,0 +1,36 @@
+{
+  "_test_data": true,
+  "_warning": "SYNTHETIC TEST DATA ONLY — NOT FOR CLINICAL USE",
+  "source_id": "au_guidelines",
+  "document": {
+    "id": "au_guidelines:diabetes-legacy-v1.0",
+    "external_id": "diabetes-legacy-v1.0",
+    "title": "Example Superseded Guideline: Type 2 Diabetes Glycaemic Targets",
+    "document_type": "clinical_guideline",
+    "jurisdiction": "AU",
+    "evidence_type": "clinical_guideline",
+    "publication_date": "2018-01-15",
+    "updated_date": "2019-06-01",
+    "version": "1.0",
+    "source_url": "https://example.gov.au/guidelines/diabetes-legacy",
+    "licence": "CC-BY-4.0",
+    "status": "superseded",
+    "retracted": false,
+    "superseded_by": "au_guidelines:diabetes-2025-v3.0",
+    "metadata_json": {
+      "organisation": "Example Health Authority",
+      "source_tier": 1,
+      "test_data": true,
+      "superseded_reason": "Replaced by updated 2025 guideline"
+    }
+  },
+  "chunks": [
+    {
+      "id": "au_guidelines:diabetes-legacy-v1.0:targets:0000",
+      "chunk_index": 0,
+      "heading": "Glycaemic targets",
+      "section_path": ["Example Superseded Guideline: Type 2 Diabetes Glycaemic Targets", "Glycaemic targets"],
+      "text": "SUPERSEDED TEST CONTENT: This legacy synthetic guideline suggested a general HbA1c target of 7.5% for all adults with type 2 diabetes. This document has been superseded and must not be used for current clinical decisions."
+    }
+  ]
+}

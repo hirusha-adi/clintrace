@@ -1,0 +1,48 @@
+{
+  "_test_data": true,
+  "_warning": "SYNTHETIC TEST DATA ONLY — NOT FOR CLINICAL USE",
+  "source_id": "au_guidelines",
+  "document": {
+    "id": "au_guidelines:hypertension-2026-v2.1",
+    "external_id": "hypertension-2026-v2.1",
+    "title": "Example Australian Guideline: Management of Hypertension in Adults",
+    "document_type": "clinical_guideline",
+    "jurisdiction": "AU",
+    "evidence_type": "clinical_guideline",
+    "publication_date": "2025-03-01",
+    "updated_date": "2026-06-12",
+    "version": "2.1",
+    "source_url": "https://example.gov.au/guidelines/hypertension-2026",
+    "licence": "CC-BY-4.0",
+    "status": "active",
+    "retracted": false,
+    "metadata_json": {
+      "organisation": "Example Health Authority",
+      "source_tier": 1,
+      "test_data": true
+    }
+  },
+  "chunks": [
+    {
+      "id": "au_guidelines:hypertension-2026-v2.1:summary:0000",
+      "chunk_index": 0,
+      "heading": "Summary",
+      "section_path": ["Example Australian Guideline: Management of Hypertension in Adults", "Summary"],
+      "text": "This synthetic Australian guideline recommends lifestyle modification as first-line management for stage 1 hypertension in low-risk adults. Pharmacological therapy should be initiated when blood pressure remains above target despite lifestyle changes or when cardiovascular risk is elevated."
+    },
+    {
+      "id": "au_guidelines:hypertension-2026-v2.1:first-line-treatment:0001",
+      "chunk_index": 1,
+      "heading": "First-line pharmacological treatment",
+      "section_path": ["Example Australian Guideline: Management of Hypertension in Adults", "Treatment", "First-line pharmacological treatment"],
+      "text": "Recommendation (Strong): For most adults requiring pharmacotherapy, initiate an ACE inhibitor (e.g. perindopril) or angiotensin receptor blocker as first-line therapy unless contraindicated. In patients of African or Caribbean ancestry, a calcium channel blocker may be preferred. Thiazide-like diuretics are acceptable alternatives when ACE inhibitors/ARBs are unsuitable.\n\nPopulation: Adults aged 18–80 with confirmed hypertension.\n\nExceptions: Pregnancy, bilateral renal artery stenosis, history of angioedema with ACE inhibitors."
+    },
+    {
+      "id": "au_guidelines:hypertension-2026-v2.1:targets:0002",
+      "chunk_index": 2,
+      "heading": "Blood pressure targets",
+      "section_path": ["Example Australian Guideline: Management of Hypertension in Adults", "Targets", "Blood pressure targets"],
+      "text": "Recommendation (Strong): Target clinic blood pressure below 140/90 mmHg for most adults, and below 130/80 mmHg for adults with diabetes, chronic kidney disease, or established cardiovascular disease when tolerated."
+    }
+  ]
+}

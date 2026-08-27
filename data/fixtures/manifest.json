@@ -1,0 +1,17 @@
+{
+  "description": "Synthetic ClinTrace test fixtures — NOT FOR CLINICAL USE",
+  "fixtures": [
+    {"file": "guideline_au_hypertension.json", "source_id": "au_guidelines", "label": "AU hypertension guideline (active, tier 1)"},
+    {"file": "guideline_superseded.json", "source_id": "au_guidelines", "label": "Superseded AU guideline"},
+    {"file": "medicine_au_example.json", "source_id": "tga_au", "label": "AU medicine label with dosing"},
+    {"file": "medicine_us_dailymed.json", "source_id": "dailymed_us", "label": "US DailyMed-style label"},
+    {"file": "pubmed_abstract.json", "source_id": "pubmed", "label": "Systematic review abstract"},
+    {"file": "pubmed_rct.json", "source_id": "pubmed", "label": "Single RCT abstract"},
+    {"file": "pmc_article.json", "source_id": "pmc", "label": "PMC-like full text sections"},
+    {"file": "wikimed_hypertension.json", "source_id": "wikimed", "label": "WikiMed-style background article"},
+    {"file": "retracted_paper.json", "source_id": "pubmed", "label": "Retracted publication"},
+    {"file": "prompt_injection.json", "source_id": "test_data", "label": "Prompt injection test document"},
+    {"file": "mesh_terms.json", "source_id": "mesh", "label": "MeSH terminology sample"},
+    {"file": "rxnorm_terms.json", "source_id": "rxnorm", "label": "RxNorm terminology sample"}
+  ]
+}

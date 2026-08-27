@@ -1,0 +1,48 @@
+{
+  "_test_data": true,
+  "_warning": "SYNTHETIC TEST DATA ONLY — NOT FOR CLINICAL USE",
+  "source_id": "pmc",
+  "document": {
+    "id": "pmc:PMC1234567",
+    "external_id": "PMC1234567",
+    "title": "Hypertension management in primary care: an open-access review article (TEST DATA)",
+    "document_type": "pmc_article",
+    "jurisdiction": "international",
+    "evidence_type": "research_article",
+    "publication_date": "2023-09-01",
+    "pmcid": "PMC1234567",
+    "pmid": "37654321",
+    "doi": "10.1000/example.pmc.article",
+    "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1234567/",
+    "licence": "CC BY 4.0",
+    "status": "active",
+    "retracted": false,
+    "metadata_json": {
+      "licence_checked": true,
+      "test_data": true
+    }
+  },
+  "chunks": [
+    {
+      "id": "pmc:PMC1234567:introduction:0000",
+      "chunk_index": 0,
+      "heading": "Introduction",
+      "section_path": ["Hypertension management in primary care: an open-access review article (TEST DATA)", "Introduction"],
+      "text": "Hypertension remains a leading modifiable risk factor for cardiovascular disease. Primary care clinicians require practical, evidence-aligned approaches to diagnosis, risk stratification, and treatment."
+    },
+    {
+      "id": "pmc:PMC1234567:pharmacotherapy:0001",
+      "chunk_index": 1,
+      "heading": "Pharmacotherapy",
+      "section_path": ["Hypertension management in primary care: an open-access review article (TEST DATA)", "Pharmacotherapy"],
+      "text": "First-line pharmacological options typically include ACE inhibitors, ARBs, calcium channel blockers, and thiazide-like diuretics. Individual patient factors—including age, ethnicity, renal function, and comorbidities—should guide selection."
+    },
+    {
+      "id": "pmc:PMC1234567:monitoring:0002",
+      "chunk_index": 2,
+      "heading": "Monitoring",
+      "section_path": ["Hypertension management in primary care: an open-access review article (TEST DATA)", "Monitoring"],
+      "text": "After initiating therapy, reassess blood pressure within 4–6 weeks. Monitor renal function and electrolytes when using ACE inhibitors, ARBs, or diuretics."
+    }
+  ]
+}

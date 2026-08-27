@@ -1,0 +1,33 @@
+{
+  "_test_data": true,
+  "_warning": "SYNTHETIC TEST DATA ONLY — NOT FOR CLINICAL USE",
+  "source_id": "pubmed",
+  "document": {
+    "id": "pubmed:38234567",
+    "external_id": "38234567",
+    "title": "Perindopril versus placebo for stage 1 hypertension: a randomised controlled trial (TEST DATA)",
+    "document_type": "rct",
+    "jurisdiction": "international",
+    "evidence_type": "rct",
+    "publication_date": "2024-06-01",
+    "pmid": "38234567",
+    "doi": "10.1000/example.rct",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/38234567/",
+    "licence": "PubMed metadata terms",
+    "status": "active",
+    "retracted": false,
+    "metadata_json": {
+      "publication_types": ["Randomized Controlled Trial", "Journal Article"],
+      "test_data": true
+    }
+  },
+  "chunks": [
+    {
+      "id": "pubmed:38234567:abstract:0000",
+      "chunk_index": 0,
+      "heading": "Abstract",
+      "section_path": ["Perindopril versus placebo for stage 1 hypertension: a randomised controlled trial (TEST DATA)", "Abstract"],
+      "text": "Objective: To evaluate perindopril 5 mg daily versus placebo in adults with stage 1 hypertension. Methods: Double-blind RCT, n=420, 12-week follow-up. Results: Perindopril reduced systolic blood pressure by 8.4 mmHg versus placebo (95% CI 6.1–10.7). Conclusions: Perindopril was effective for blood pressure reduction in this synthetic trial dataset."
+    }
+  ]
+}
